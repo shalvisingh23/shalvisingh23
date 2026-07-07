@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6C63FF,50:8A2BE2,100:4B0082&text=Shalvi%20Singh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&width=850&lines=Software+Developer;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;BCA+Student+%40+Amity+University+Jharkhand;Building+Scalable+Applications"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=8A2BE2&center=true&vCenter=true&width=850&lines=Software+Developer;Full+Stack+Developer;BCA+Student+%40+Amity+University+Jharkhand;Building+Scalable+Applications"/>
 
 <p>
 <img src="https://img.shields.io/badge/BCA-Amity%20University-6C63FF?style=for-the-badge"/>
@@ -44,12 +44,11 @@
 
 I'm **Shalvi Singh**, a BCA student at **Amity University Jharkhand** with a passion for building scalable software solutions that solve real-world problems.
 
-I enjoy designing full-stack applications, developing backend systems, exploring Artificial Intelligence, and creating user-focused digital products.
+I enjoy designing full-stack applications, developing backend systems, and creating user-focused digital products.
 
 My interests include:
 
 - Full Stack Web Development
-- Artificial Intelligence & Machine Learning
 - Software Engineering
 - REST API Development
 - Database Design
@@ -64,7 +63,6 @@ My interests include:
 - Software Development Internship
 - Full Stack Developer Roles
 - Software Engineering Internships
-- AI/ML Projects
 - Open Source Collaboration
 
 ---
@@ -117,7 +115,6 @@ My interests include:
 |---------|------------|---------|
 | Predictive Analytics | ⭐⭐⭐⭐☆ | Predictive Maintenance using NASA C-MAPSS Dataset |
 | Data Analysis | ⭐⭐⭐⭐☆ | Python, Data Cleaning, Feature Engineering |
-| Machine Learning | ⭐⭐⭐⭐☆ | Remaining Useful Life (RUL) Prediction |
 | Dashboard Development | ⭐⭐⭐⭐☆ | Data Visualization & Monitoring |
 | Software Engineering | ⭐⭐⭐⭐⭐ | Designing scalable applications |
 | Database Systems | ⭐⭐⭐⭐☆ | SQL, MySQL, DBMS |
@@ -177,7 +174,7 @@ A modern enterprise-grade visitor management platform developed entirely by me f
 - Implemented responsive dashboard
 - Developed end-to-end architecture independently
 
-**Status:** 🚧 Active Development
+**Status:** Completed!
 
 </details>
 
@@ -282,35 +279,7 @@ A console-based finance management application developed using Java and JDBC for
 
 ---
 
-<details>
-<summary><h2>🏭 SAIL Internship – Research & Development Centre</h2></summary>
 
-Completed a technical internship at the Research & Development Centre of SAIL, gaining practical exposure to enterprise software development, industrial workflows, and digital transformation initiatives.
-
-| Category | Details |
-|-----------|---------|
-| **Organization** | Steel Authority of India Limited (SAIL) |
-| **Duration** | May 2026 – June 2026 |
-| **Role** | Software Development Intern |
-
-### Work Highlights
-
-- Contributed to enterprise software development
-- Worked on full-stack application development
-- Collaborated in an industrial development environment
-- Participated in software design and implementation
-- Learned software deployment workflows
-- Gained exposure to large-scale organizational systems
-
-### Skills Developed
-
-- Full Stack Development
-- Team Collaboration
-- Software Engineering
-- Problem Solving
-- Enterprise Application Development
-
-</details>
 
 ---
 
@@ -318,11 +287,10 @@ Completed a technical internship at the Research & Development Centre of SAIL, g
 
 | Year | Project | Domain |
 |------|---------|--------|
-| 2025 | MaintAI | Artificial Intelligence |
-| 2025 | Expense Tracker | Java Development |
-| 2025–26 | CampusVerse | Full Stack |
+| 2025 | MaintAI | Data Analysis |
+| 2025 | CampusVerse | Frontend |
+| 2026 | Expense Tracker | Java Development |
 | 2026 | SteelGate | Enterprise Full Stack |
-| 2026 | SAIL Internship Project | Enterprise Software |
 
 ---
 
@@ -430,7 +398,7 @@ Completed a technical internship at the **Research & Development Centre**, gaini
 | Database | MySQL, SQL |
 | CS Fundamentals | DBMS, OOP, REST APIs |
 | Version Control | Git, GitHub |
-| Tools | VS Code, Postman, Figma |
+| Tools | VS Code, Postman, Figma, IntelliJ |
 
 ---
 
@@ -442,37 +410,9 @@ Completed a technical internship at the **Research & Development Centre**, gaini
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-&nbsp;
-
-<!-- Replace with your actual profile links -->
-
-<a href="#">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-&nbsp;
-
-<a href="#">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-&nbsp;
-
-<a href="#">
-<img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
-</a>
-
-&nbsp;
-
-<a href="#">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
 </p>
 
-> Replace the `#` links above with your actual LeetCode, GeeksforGeeks, HackerRank, and CodeChef profile URLs.
 
----
 
 # Professional Goals
 
