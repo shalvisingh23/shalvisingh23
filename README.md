@@ -6,7 +6,7 @@
 
 <p>
 <img src="https://img.shields.io/badge/BCA-Amity%20University-6C63FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CGPA-8.73-purple?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CGPA-8.71-purple?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Ranchi-India-blueviolet?style=for-the-badge"/>
 </p>
 
